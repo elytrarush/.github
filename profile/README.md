@@ -1,2 +1,3 @@
-![banner](https://github.com/user-attachments/assets/2e0d084d-4e55-4879-bbda-d423c93a0edb)
+<img width="468" height="60" alt="elytrarush-social-468x60" src="https://github.com/user-attachments/assets/97ead819-371f-4ffe-8278-40a24a6db0a9" />
+
 ### ElytraRush | Elytra TimeTrial
